@@ -1,0 +1,6 @@
+{
+  "name": "Business Ledger",
+  "description": "Track daily customer transactions and manage outstanding credit balances for small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
